@@ -5,7 +5,7 @@ function appendToDisplay(value) {
 function clearDisplay() {
     document.getElementById('display').value = '';
 }
-
+jk
 function calculateResult() {
     const display = document.getElementById('display');
     try {
@@ -14,3 +14,4 @@ function calculateResult() {
         display.value = 'Error';
     }
 }
+
